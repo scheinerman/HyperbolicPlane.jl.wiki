@@ -1,3 +1,15 @@
 ## Hyperbolic Points
 
-Points in the hyperbolic plane are 
+Points in the hyperbolic plane are created with `HPoint`. There are a few variants:
++ `HPoint(r,theta)` creates a new point with polar coordinates `(r,theta)`. Note that `r` is distance from the origin in the hyperbolic plane and therefore may be large.
++ `HPoint(z)` where `z` is a complex number. This creates a hyperbolic point corresponding to the complex number `z` in the interior of the unit disk. We require `abs(z)<1` to hold. 
++ `HPoint()` is the same as `HPoint(0)`.
+
+The function `RandomHPoint()` returns a random point in the hyperbolic plane.
+
+### Associated functions
+
++ `polar(P)` returns `(r,theta)`, the polar coordinates of `P`.
++ `dist(P,Q)` returns the distance between the two points. With one argument `dist(P)` returns the distance from `P` to the origin.
++ `getz(P)` returns the complex number that represents `P` in the unit disk.
+
