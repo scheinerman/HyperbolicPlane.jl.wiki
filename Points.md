@@ -12,6 +12,8 @@ The function `RandomHPoint()` returns a random point in the hyperbolic plane.
 + `polar(P)` returns `(r,theta)`, the polar coordinates of `P`.
 + `dist(P,Q)` returns the distance between the two points. With one argument, `dist(P)` returns the distance from `P` to the origin.
 + `getz(P)` returns the complex number that represents `P` in the unit disk.
++ `collinear(P,Q,R)` tests if the three points are collinear.
++ `between(P,Q,R)` tests if the points are collinear and `Q` is between `P` and `R`.
 
 ```
 julia> P = HPoint(2,pi/3)
