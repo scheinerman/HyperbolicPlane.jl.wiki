@@ -12,13 +12,16 @@ There are various ways to represent hyperbolic geometry using ideas from Euclide
 
 There are various advantages to working in this model, but our motivation is the ability to visualize the entire hyperbolic plane in a single image. In addition, points in the hyperbolic plane then correspond exactly to complex numbers with absolute value less than 1.
 
-## Julia Matters
+## Getting Started
 
-`HyperbolicPlane` is a registered Julia module and so may be installed with the package manager:
+`HyperbolicPlane` is a registered Julia module and may be installed with the package manager:
 ```julia
 pkg> add HyperbolicPlane
 ```
-It depends on the `Plots`, `LinearFractionalTransformations`, and `AbstractLattices` modules (which should automatically be loaded). We suggest starting a REPL session as follows:
+It depends on the [`Plots`](https://github.com/JuliaPlots/Plots.jl), 
+[`LinearFractionalTransformations`](https://github.com/scheinerman/LinearFractionalTransformations.jl), 
+and [`AbstractLattices`](https://github.com/scheinerman/AbstractLattices.jl)
+modules (which should automatically be loaded). We suggest starting a REPL session as follows:
 ```julia
 julia> using HyperbolicPlane, Plots
 ```
