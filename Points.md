@@ -10,6 +10,21 @@ The function `RandomHPoint()` returns a random point in the hyperbolic plane.
 ### Associated functions
 
 + `polar(P)` returns `(r,theta)`, the polar coordinates of `P`.
-+ `dist(P,Q)` returns the distance between the two points. With one argument `dist(P)` returns the distance from `P` to the origin.
++ `dist(P,Q)` returns the distance between the two points. With one argument, `dist(P)` returns the distance from `P` to the origin.
 + `getz(P)` returns the complex number that represents `P` in the unit disk.
+
+```
+julia> P = HPoint(2,pi/3)
+HPoint(1.9999999999999998, 1.0471975511965976)
+
+julia> polar(P)
+(1.9999999999999998, 1.0471975511965976)
+
+julia> getz(P)
+0.38079707797788254 + 0.6595598864314599im
+
+julia> dist(P)
+1.9999999999999998
+```
+
 
