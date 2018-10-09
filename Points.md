@@ -7,7 +7,7 @@ Points in the hyperbolic plane are created with `HPoint`. There are a few varian
 
 The function `RandomHPoint()` returns a random point in the hyperbolic plane.
 
-### Associated functions
+### Associated Functions
 
 + `polar(P)` returns `(r,theta)`, the polar coordinates of `P`.
 + `dist(P,Q)` returns the distance between the two points. With one argument, `dist(P)` returns the distance from `P` to the origin.
