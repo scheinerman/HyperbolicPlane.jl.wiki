@@ -6,3 +6,11 @@ Lines can be created by one of the following:
 + `HLine(P,Q)` where `P` and `Q` are distinct points. This returns the unique line through the two points. This can also be created using `P ∨ Q` (the `\vee` symbol).
 + `HLine(S)` where `S` is a line segment. This returns the line containing `S`.
 + `HLine(a,b)` where `a` and `b` are real numbers that give the angles.
+
+`RandomHLine()` creates a random line by choosing two points on the unit circle uniformly at random.
+
+### Associated Functions
+
++ `meet_check(L,LL)` determines if the two lines intersect.
++ `meet(L,LL)` gives the point of intersection of the two lines (or an error if they don't intersect). Also available as `L ∧ LL` (the `\wedge` symbol).
++ `point_on_line(L)` returns a point on the line. 
