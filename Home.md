@@ -10,5 +10,5 @@ This module provides the basics of hyperbolic geometry such as points, line segm
 
 There are various ways to represent hyperbolic geometry using ideas from Euclidean geometry. We have chosen to work in the [Poincaré Disk](https://en.wikipedia.org/wiki/Poincar%C3%A9_disk_model) model. In this model, hyperbolic points correspond to points in the interior of the unit disk centered at the origin. Hyperbolic lines correspond to (open) arcs of circles that whose end points are on the unit circle and meet that circle at right angles. (Diameters of the unit circle are also hyperbolic lines.)
 
-There are various advantages to working in this model, but our motivation that it is possible to visualize the entire hyperbolic plane in a single image. 
+There are various advantages to working in this model, but our motivation is the ability to visualize the entire hyperbolic plane in a single image. 
 
