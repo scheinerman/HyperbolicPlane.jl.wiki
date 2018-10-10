@@ -1,4 +1,4 @@
-## Visualization
+# Visualization
 
 Using the `Plots` module, hyperbolic objects can be drawn on the screen. The most key function is `draw()` which takes as argument an `HObject` or list of `HObjects` and draws them on the screen. It's best to start with an example:
 ```
