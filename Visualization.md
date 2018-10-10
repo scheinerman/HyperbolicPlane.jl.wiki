@@ -24,3 +24,5 @@ Figures may be saved as graphics files using the `savefig` function provided by 
 ```
 julia> savefig("mypicture.pdf")
 ```
+
+To modify how objects appear on the screen (color, line style, etc.) see the [Attributes](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Attributes) page.
