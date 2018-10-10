@@ -5,11 +5,15 @@ Polygons are created as follows:
 + `HPolygon(point_list)` creates a new polygon from a one-dimensional array of points.
 + `HPolygon()` creates an "empty" polygon (no points).
 
-The following functions create regular polygons (all sides have the same length and all angles have the same size). 
+### Regular Polygons
+
+The following functions create regular polygons (all sides have the same length and all angles have the same measure). The polygons are centered at the origin, the first vertex is on the positive x-axis proceed counterclockwise.
 + `equilateral(n,s)` creates a regular `n`-gon in which all sides have length `s.
 + `equiangular(n,theta)` creates a regular `n`-gon` in which all angles have measure `theta` (radians). 
 
-#### Vertex Order 
+
+
+### Vertex Order 
 
 The vertices of an `HPolygon` are stored in a given order. 
 Use `add_point!(X,P)` to append a point `P` to the end of the polygon `X`.  Use `endpoints(X)`.
