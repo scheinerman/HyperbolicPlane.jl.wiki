@@ -1,4 +1,4 @@
-## Equality Checking
+# Equality Checking
 
 Numerical rounding makes exact equality checking problematic. This issue arises when testing if two points are the same, or if a point lies on a particular line, and so on. Our solution is this: If the agreement is "close enough" then we return `true` to the query. 
 
