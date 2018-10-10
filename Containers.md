@@ -6,5 +6,19 @@ As a remedy, we provide the `HContainer` type which is an unordered collection o
 + `HContainer()` creates a new, empty container.
 + `HContainer(A,B,C,...)` creates a new container including the listed items.
 
+### Addition/Deletion
+
+Use these functions to modify an `HContainer`:
++ `add!(C,X)` adds `X` to the container `C`.
++ `delete!(C,X)` deletes `X` from the container.
+
+Note that these functions are rather inefficient because we need to test if `X` is in the container by comparing it to the (potentially) all the elements in `C`.
+
+### Associated Functions
+
++ `in(X,C)` tests if `X` is in the container `C`.
++ `collect(C)` creates an array from the elements in `C`.
++ `length(C)` is the number of elements in `C`.
+
 
 
