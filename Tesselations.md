@@ -13,7 +13,18 @@ is seeded with a polygon centered at the origin.
 
 Alternatively, in `tesselation(n,k,depth,true)` the tesselation is seeded with `k` polygons containing the origin as a common vertex. Hence, when `depth` equals one, only `k` polygons are created.
 
-The generation of the tesselation is computationally intensive. 
+The generation of a tesselation is computationally intensive. 
+
+### Example
+We recommend you try this:
+```
+julia> using HyperbolicPlane, Plots
+
+julia> C = tesselation(5,4,6)
+HContainer of size 441
+
+julia> plot(); draw(C); finish()
+```
 
 
 
