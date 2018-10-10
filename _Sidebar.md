@@ -11,3 +11,4 @@ Contents
 <hr>
 
 + [Equality](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Equality)
++ [Containers](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Containers)
