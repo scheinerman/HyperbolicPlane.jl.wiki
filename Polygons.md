@@ -1,4 +1,4 @@
-## Hyperbolic Polygons
+# Hyperbolic Polygons
 
 Polygons are created as follows:
 + `HPolygon(P1,P2,...)` creates a new polygon from point arguments.
