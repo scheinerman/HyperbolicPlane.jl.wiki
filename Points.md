@@ -1,4 +1,4 @@
-## Hyperbolic Points
+# Hyperbolic Points
 
 Points in the hyperbolic plane are created with `HPoint`. There are a few variants:
 + `HPoint(r,theta)` creates a new point with polar coordinates `(r,theta)`. Note that `r` is distance from the origin in the hyperbolic plane and therefore may be large.
