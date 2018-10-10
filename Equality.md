@@ -27,7 +27,10 @@ false
 
 ### Object Comparison
 
-Hyperbolic objects can be tested for equality with `==`. Note that two segments [resp. two triangles] compare equal provided they have the same end points regardless of order. Two polygons are considered equal if they have the same end points in the same order, but we allow that order to by reversed and/or cyclically shifted.
+Hyperbolic objects can be tested for equality with `==`. 
+Note that two segments [resp. two triangles] compare equal provided they have the same end points regardless of order. 
+Two polygons are considered equal provided they have the same end points in the same order, 
+but we allow that order to by reversed and/or cyclically shifted.
 ```
 julia> A = RandomHPoint(); B = RandomHPoint(); C = RandomHPoint(); D = RandomHPoint();
 
