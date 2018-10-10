@@ -13,8 +13,14 @@ These commands draw the points `A` and `B` as dots, the segment `S` as an arc, t
 
 The `finish()` function is also necessary at times to force the items drawn to appear on the screen. 
 
-After these commands, one can continue like this:
+After these commands, one can continue like this to plot the midpoint of the segment:
 ```
 julia> M = midpoint(S); draw(M); finish()
 ```
-to also plot the midpoint of the segment.
+
+The `draw()` function may also be passed an `HContainer` to draw. This will result in all the elements of the container being shown on the screen, but the order in which they appear is not specified.
+
+Figures may be saved as graphics files using the `savefig` function provided by `Plots`. 
+```
+julia> savefig("mypicture.pdf")
+```
