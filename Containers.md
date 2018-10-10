@@ -20,5 +20,10 @@ Note that these functions are rather inefficient because we need to test if `X` 
 + `collect(C)` creates an array from the elements in `C`.
 + `length(C)` is the number of elements in `C`.
 
+### Technical Note
+
+Elements of an `HContainer` are held in a field named `objs` which has type `Set{HObject}`. 
+To iterate over the elements of an `HContainer` one may choose to do this:
+`for X in C.objs; #code; end`.
 
 
