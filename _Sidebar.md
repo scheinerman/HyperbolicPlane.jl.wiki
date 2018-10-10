@@ -7,5 +7,7 @@ Contents
 + [Polygons](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Polygons)
 + [Plane](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Plane)
 + [Objects](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Objects)
+
 <hr>
+
 + [Equality](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Equality)
