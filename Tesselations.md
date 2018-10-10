@@ -16,7 +16,7 @@ Alternatively, in `tesselation(n,k,depth,true)` the tesselation is seeded with `
 The generation of a tesselation is computationally intensive. 
 
 ### Example
-We recommend you try this:
+We recommend that you try this:
 ```
 julia> using HyperbolicPlane, Plots
 
