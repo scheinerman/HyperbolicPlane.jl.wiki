@@ -12,3 +12,4 @@ If `S` is a line segment and `P` is a point, then `S+P` creates the triangle who
 + `angle(A,B,C)` returns the angle between the line segments `BA` and `BC`.
 + `angles(T)` returns the three vertex angles of the triangle (in ascending order).
 + `area(T)` returns the area of the triangle. 
++ `perimeter(T)` returns the perimeter (sum of the lengths of the sides) of `T`.
