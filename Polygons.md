@@ -24,6 +24,9 @@ a,b,c = endpoints(T)
 X = HPolygon(a,b,c)
 ```
 
+*Note*: Vertices in the polygon `X` are held in a one-dimensional array `X.plist`. OK to look, but don't probably best to not touch.
+
+
 ### Associated Functions
 
 + `add_point!(X,P)` appends the point `P` as the last vertex of the polygon `X`.
