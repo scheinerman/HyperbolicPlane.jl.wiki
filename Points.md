@@ -28,5 +28,6 @@ julia> getz(P)
 julia> dist(P)
 1.9999999999999998
 ```
-Note that the result of `dist(P)` is not `2.0` because of round off. See
+Note that the result of `dist(P)` is not `2.0` because of round off. 
+We discuss this problem  [here](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Equality).
 
