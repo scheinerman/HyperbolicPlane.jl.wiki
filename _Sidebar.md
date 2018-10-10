@@ -14,3 +14,4 @@ Contents
 + [Transformations](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Transformations)
 + [Visualization](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Visualization)
 + [Attributes](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Attributes)
++ [Tesselations](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Tesselations)
