@@ -17,7 +17,7 @@ There are various advantages to working in this model, but our motivation is the
 ## Getting Started
 
 `HyperbolicPlane` is a registered Julia module and may be installed with the package manager:
-```julia
+```
 pkg> add HyperbolicPlane
 ```
 It depends on the [`Plots`](https://github.com/JuliaPlots/Plots.jl), 
