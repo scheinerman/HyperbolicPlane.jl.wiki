@@ -7,7 +7,7 @@ Polygons are created as follows:
 
 ### Regular Polygons
 
-The following functions create regular polygons (all sides have the same length and all angles have the same measure). The polygons are centered at the origin, the first vertex is on the positive x-axis proceed counterclockwise.
+The following functions create regular polygons (all sides have the same length and all angles have the same measure). The polygons are centered at the origin, the first vertex is on the positive x-axis and the others follow counterclockwise.
 + `equilateral(n,s)` creates a regular `n`-gon in which all sides have length `s.
 + `equiangular(n,theta)` creates a regular `n`-gon` in which all angles have measure `theta` (radians). 
 
