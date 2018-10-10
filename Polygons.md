@@ -5,7 +5,24 @@ Polygons are created as follows:
 + `HPolygon(point_list)` creates a new polygon from a one-dimensional array of points.
 + `HPolygon()` creates an "empty" polygon (no points).
 
-The vertices of an `HPolygon` are stored in a given order. 
-Use `add_point!(X,P)` to append a point `P` to the end of the polygon `X`. 
+#### Vertex Order 
 
-If `T` is an `HTriangle`, then `HPolygon(T)` creates 
+The vertices of an `HPolygon` are stored in a given order. 
+Use `add_point!(X,P)` to append a point `P` to the end of the polygon `X`.  Use `endpoints(X)`.
+
+If `T` is an `HTriangle`, then `HPolygon(T)` creates a polygon with the same vertices as `T`. Don't make any assumptions about their order. To be certain of the order, do this:
+```
+a,b,c = endpoints(T)
+X = HPolygon(a,b,c)
+```
+
+### Associated Functions
+
++ `add_point!(X,P)` appends the point `P` as the last vertex of the polygon `X`.
++ `endpoints(X)` returns a list of the vertices of `X` in the order in which they are held in `X`.
++ `npoints(X)` returns the number of points in `X`.
++ `angles(X)` returns a list containing the angles at each vertex.
++ `sides(X)` returns a list of line segments that are the sides of the polygon.
++ `perimeter(X)` returns the sum of the lengths of the sides of `X`. Notes:
+  + If `X` has 0 or 1 vertices, the result is `0.0`.
+  + If `X` has 2 vertices, the result is twice the distance between those two points.
