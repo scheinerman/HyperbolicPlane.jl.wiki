@@ -24,7 +24,8 @@ a,b,c = endpoints(T)
 X = HPolygon(a,b,c)
 ```
 
-*Note*: Vertices in the polygon `X` are held in a one-dimensional array `X.plist`. OK to look, but don't probably best to not touch.
+*Note*: Vertices in the polygon `X` are held in a one-dimensional array `X.plist`. 
+OK to look, but probably best to not touch.
 
 
 ### Associated Functions
