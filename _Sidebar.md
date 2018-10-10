@@ -5,3 +5,4 @@ Contents
 + [Lines](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Lines)
 + [Triangles](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Triangles)
 + [Polygons](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Polygons)
++ [Plane](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Plane)
