@@ -1,3 +1,5 @@
+# The Hyperbolic Plane
+
 This is the documentation for the `HyperbolicPlane`  module.
 
 ## Brief Introduction
