@@ -24,3 +24,19 @@ julia> equality_threshold(0)
 julia> in(M,A+B)
 false
 ```
+
+### Object Comparison
+
+Hyperbolic objects can be tested for equality with `==`. Note that two segments [resp. two triangles] compare equal provided they have the same end points regardless of order. Two polygons are considered equal if they have the same end points in the same order, but we allow that order to by reversed and/or cyclically shifted.
+```
+julia> A = RandomHPoint(); B = RandomHPoint(); C = RandomHPoint(); D = RandomHPoint();
+
+julia> HPolygon(A,B,C,D) == HPolygon(C,B,A,D)
+true
+
+julia> HPolygon(A,B,C,D) == HPolygon(A,B,D,C)
+false
+
+julia> A+B+C == A+C+B
+true
+```
