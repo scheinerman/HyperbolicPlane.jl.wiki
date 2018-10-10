@@ -1,4 +1,4 @@
-## Containers
+# Containers
 
 One may keep a list of hyperbolic objects in a one-dimensional array (of type `Array{HObject,1}` if the list contains different sorts of objects such as points, lines, and so on). However, Julia's `Set` container doesn't work well because we don't have a reliable way to hash hyperbolic objects.
 
