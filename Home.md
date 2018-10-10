@@ -24,7 +24,7 @@ It depends on the [`Plots`](https://github.com/JuliaPlots/Plots.jl),
 [`LinearFractionalTransformations`](https://github.com/scheinerman/LinearFractionalTransformations.jl), 
 and [`AbstractLattices`](https://github.com/scheinerman/AbstractLattices.jl)
 modules (which should automatically be loaded). We suggest starting a REPL session as follows:
-```julia
+```
 julia> using HyperbolicPlane, Plots
 ```
 
