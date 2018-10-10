@@ -1,4 +1,4 @@
-## Hyperbolic Triangles
+# Hyperbolic Triangles
 
 Triangles are created by `HTriangle(A,B,C)` where `A,B,C` are points. This may also be done as `A+B+C`. 
 
