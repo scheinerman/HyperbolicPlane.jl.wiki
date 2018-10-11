@@ -5,6 +5,7 @@ Contents
 + [Lines](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Lines)
 + [Triangles](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Triangles)
 + [Polygons](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Polygons)
++ [Circles](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Circles) 
 + [Plane](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Plane)
 + [Objects](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Objects)
 
