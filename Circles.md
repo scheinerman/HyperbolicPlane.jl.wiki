@@ -5,7 +5,7 @@
 A new circle in the hyperbolic plane is created with `HCircle(P,r)` 
 where `P` is the center (type `HPoint`) and `r` is the radius.
 
-**To do**: Also `HCircle(A,B,C)` where `A,B,C` are three distinct, noncollinear points. [Not implemented]
+**To do**: `HCircle(A,B,C)` where `A,B,C` are three distinct, noncollinear points. [Not implemented]
 
 
 
