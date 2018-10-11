@@ -1,7 +1,5 @@
 # Hyperbolic Circles
 
-**Hyperbolic circles are not yet fully implemented. This is work in progress.**
-
 A new circle in the hyperbolic plane is created with `HCircle(P,r)` 
 where `P` is the center (type `HPoint`) and `r` is the radius.
 
@@ -17,5 +15,5 @@ hyperbolic plane. An error is generated in that case.
 + `get_center(C)` returns the center of the circle.
 + `get_radius(C)` returns the radius of the circle.
 + `points_on_circle(C)` returns a 3-tuple of points that lie on the circle. 
-+ `circumference(C)` [Not implemented]
-+ `area(C)` [Not implemented]
++ `circumference(C)` [Not implemented yet]
++ `area(C)` [Not implemented yet]
