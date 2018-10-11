@@ -5,11 +5,11 @@
 A new circle in the hyperbolic plane is created with `HCircle(P,r)` 
 where `P` is the center (type `HPoint`) and `r` is the radius.
 
+To create a circle that includes three noncollinear points, use
+`HCircle(A,B,C)`. **Note**: Some triples of noncollinear points do not define a circle in the
+hyperbolic plane. An error is generated in that case.  
+
 `RandomHCircle()` creates a random circle with center at a `RandomHPoint()` and radius `-log(rand())`.
-
-**To do**: `HCircle(A,B,C)` where `A,B,C` are three distinct, noncollinear points. [Not implemented]
-
-
 
 
 ### Associated Functions
