@@ -11,7 +11,7 @@ Attributes can be modified using the following functions.
 + `set_thickness(L,t)` specifies the thickness used to draw segments, lines, triangles, polygons, or the boundary of the plane. The default is `t=1`.
 + `set_line_style(L,t)` specifies the style given to segments, lines, etc. The default is `:solid` (except for an `HPlane` in which case it is `:dot`).
 
-When an object is copied of transformed, the copy does not inherit the attributes of the original. One can use `copy_attr(A,B)` to give `A` the attributes associated with `B`.
+When an object is copied or transformed, the copy does not inherit the attributes of the original. One can use `copy_attr(A,B)` to give `A` the attributes associated with `B`.
 
 ### Access to Attributes
 
