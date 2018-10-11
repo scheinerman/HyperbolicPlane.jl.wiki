@@ -15,5 +15,5 @@ hyperbolic plane. An error is generated in that case.
 + `get_center(C)` returns the center of the circle.
 + `get_radius(C)` returns the radius of the circle.
 + `points_on_circle(C)` returns a 3-tuple of points that lie on the circle. 
-+ `circumference(C)` [Not implemented yet]
-+ `area(C)` [Not implemented yet]
++ `circumference(C)` returns the circumference of the circle.
++ `area(C)` returns the area of the circle.
