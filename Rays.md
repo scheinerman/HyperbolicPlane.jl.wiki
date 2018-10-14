@@ -15,11 +15,12 @@ A hyperbolic ray, `HRay`, is created either by specifying a vertex and a directi
 
 + `get_vertex(R)` returns the point that's the vertex of `R`.
 + `HLine(R::HRay)` returns the line that contains the ray.
++ `point_on_ray(R::HRay)` returns a point in the interior of the ray.
++ `in(P::HPoint,R::HRay)` determines if `P` lies on `R`.
 
 
 ## TO DO LIST
 
-+ `point_on_ray(R::HRay)` -- return a point on R
 + `draw(R::HRay)`
 + `meet` of rays with each other, lines, segments
 + `reflect_across` 
