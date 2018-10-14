@@ -21,6 +21,5 @@ A hyperbolic ray, `HRay`, is created either by specifying a vertex and a directi
 
 ## TO DO LIST
 
-+ `draw(R::HRay)`
 + `meet` of rays with each other, lines, segments
 + `reflect_across` 
