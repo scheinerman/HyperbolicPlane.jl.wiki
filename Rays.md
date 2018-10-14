@@ -1,6 +1,3 @@
-**UNDER CONSTRUCTION** 
-
-
 # Rays
 
 
@@ -8,7 +5,7 @@ A hyperbolic ray, `HRay`, is created either by specifying a vertex and a directi
 + `HRay(P::HPoint, theta::Real)` is a ray from `P` pointing to infinity in direction `theta`.
 + `HRay(A::HPoint, B::HPoint)` is a ray starting at `A` and passing through `B`.
 
-`RandomHRay()` creates a random ray.
+`RandomHRay(P::HPoint)` creates a random ray with vertex `P`. `RandomHRay()` creates a random ray with a random vertex.
 
 
 ### Associated Functions
