@@ -1,8 +1,9 @@
 Contents
 + [Home](https://github.com/scheinerman/HyperbolicPlane.jl/wiki)
 + [Points](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Points)
-+ [Segments](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Segments)
 + [Lines](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Lines)
++ [Rays](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Rays)
++ [Segments](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Segments)
 + [Triangles](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Triangles)
 + [Polygons](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Polygons)
 + [Circles](https://github.com/scheinerman/HyperbolicPlane.jl/wiki/Circles) 
