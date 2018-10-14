@@ -13,7 +13,9 @@ Lines can be created by one of the following:
 
 + `meet_check(L,LL)` determines if the two lines intersect.
 + `meet(L,LL)` gives the point of intersection of the two lines (or an error if they don't intersect). Also available as `L ∧ LL` (the `\wedge` symbol).
-+ `point_on_line(L)` returns a point on the line. 
++ `point_on_line(L)` returns a point on the line. \
++ `perpendicular(L,P)` returns a line that is perpendicular to `L` that includes the point `P`. 
+Also: `perpendicular(L)` returns an arbitrary perpendicular line to `L`.
 
 ### Technical note
 
