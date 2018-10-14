@@ -1,6 +1,6 @@
 # Meet and Join
 
-We implement the following operations for points, segments, and lines.
+We implement the following operations for points, segments, rays, and lines.
 
 ## Connecting Points
 
@@ -13,4 +13,5 @@ If `P`, `Q`, and `R` are points:
 
 ## Intersection
 
-If `A` and `B` are lines or line segments, then `meet_check(A,B)` determines if they have a point in common. To determine that point of intersection, use `meet(A,B)` or `A ∧ B`.
+If `A` and `B` are rays, lines, or line segments, then `meet_check(A,B)` determines if they have a *unique*
+point in common. To determine that point, use `meet(A,B)` or `A ∧ B`.
