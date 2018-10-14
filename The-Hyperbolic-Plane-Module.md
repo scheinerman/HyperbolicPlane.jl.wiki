@@ -1,6 +1,6 @@
 # The Hyperbolic Plane
 
-This is the documentation for the `HyperbolicPlane`  module.
+This is the documentation for the `HyperbolicPlane`  Julia module.
 
 ## Brief Introduction
 
