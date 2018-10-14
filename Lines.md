@@ -16,6 +16,7 @@ Lines can be created by one of the following:
 + `point_on_line(L)` returns a point on the line. \
 + `perpendicular(L,P)` returns a line that is perpendicular to `L` that includes the point `P`. 
 Also: `perpendicular(L)` returns an arbitrary perpendicular line to `L`.
++ `dist(L,P)`, or `dist(P,L)`, returns the distance from a point to a line. 
 
 ### Technical note
 
