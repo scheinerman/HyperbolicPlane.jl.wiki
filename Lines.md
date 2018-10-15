@@ -17,6 +17,7 @@ Lines can be created by one of the following:
 + `perpendicular(L,P)` returns a line that is perpendicular to `L` that includes the point `P`. 
 Also: `perpendicular(L)` returns an arbitrary perpendicular line to `L`.
 + `dist(L,P)`, or `dist(P,L)`, returns the distance from a point to a line. 
++ `same_side(P,Q,L)` determines if the points `P` and `Q` lie in the same (closed) halfplane determined by `L`. `L` may also be an `HSegment` or an `HRay`.
 
 ### Technical note
 
