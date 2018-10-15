@@ -14,3 +14,4 @@ If `S` is a line segment and `P` is a point, then `S+P` creates the triangle who
 + `area(T)` returns the area of the triangle. 
 + `perimeter(T)` returns the perimeter (sum of the lengths of the sides) of `T`.
 + `interior_point(T)` returns a point in the interior of `T`.
++ `in(P,T)` checks if the point is on the boundary of, or interior to, the triangle. 
