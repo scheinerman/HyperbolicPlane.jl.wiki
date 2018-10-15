@@ -17,4 +17,4 @@ hyperbolic plane. An error is generated in that case.
 + `points_on_circle(C)` returns a 3-tuple of points that lie on the circle. 
 + `circumference(C)` returns the circumference of the circle.
 + `area(C)` returns the area of the circle.
-+ `in(P,C)` checks if the point is on the circumference or, or is interior to, the circle.
++ `in(P,C)` checks if the point is on the circumference of, or is interior to, the circle.
