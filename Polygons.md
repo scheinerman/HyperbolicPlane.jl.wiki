@@ -11,7 +11,13 @@ The following functions create regular polygons (all sides have the same length 
 + `equilateral(n,s)` creates a regular `n`-gon in which all sides have length `s`.
 + `equiangular(n,theta)` creates a regular `n`-gon in which all angles have measure `theta` (radians). 
 
+### Legitimate Polygons
 
+The `HPolygon` constructor is very permissive; *any* sequence of vertices may be passed. We provide the following functions
+to ensure that the polygon is truly a polygon.
++ `polygon_check(P::HPolygon, quiet::Bool=false)` checks that the polygon has at least three vertices,
+that the vertices are distinct, and that none of the angles are 0 or π. If `quiet` is set to `false`, then an 
+explanation for why the polygon failed the check is printed. 
 
 ### Vertex Order 
 
