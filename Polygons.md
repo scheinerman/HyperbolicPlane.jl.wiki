@@ -45,3 +45,4 @@ OK to look, but probably best to not touch.
 + `perimeter(X)` returns the sum of the lengths of the sides of `X`. Notes:
   + If `X` has 0 or 1 vertices, the result is `0.0`.
   + If `X` has 2 vertices, the result is twice the distance between those two points.
++ `in(p::HPoint, X::HPolygon)` returns `true` if `p` is on the boundary of or in the interior of `X`. Important that `X` passes `polygon_check` and `is_simple`, otherwise the result might not be meaningful. **Not implemented yet.**
