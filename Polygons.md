@@ -18,7 +18,7 @@ to ensure that the polygon is truly a polygon.
 + `polygon_check(P::HPolygon, quiet::Bool=false)` checks that the polygon has at least three vertices,
 that the vertices are distinct, and that none of the angles are 0 or π. If `quiet` is set to `false`, then an 
 explanation for why the polygon failed the check is printed. 
-+ `is_simple(P::HPolygon)` checks that the polygon does not self intersect. **Not implemented**
++ `is_simple(P::HPolygon)` returns true if the polygon does not self-intersect. Recommend using `polygon_check` first.
 
 ### Vertex Order 
 
