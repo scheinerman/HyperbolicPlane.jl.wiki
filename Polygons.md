@@ -5,6 +5,9 @@ Polygons are created as follows:
 + `HPolygon(point_list)` creates a new polygon from a one-dimensional array of points.
 + `HPolygon()` creates an "empty" polygon (no points).
 
+`RandomHPolygon(n)` creates a random polygon with `n` sides. In addition, `RandomHPolygon(n,true)` creates a 
+random polygon that does not self intersect. 
+
 ### Regular Polygons
 
 The following functions create regular polygons (all sides have the same length and all angles have the same measure). The polygons are centered at the origin, the first vertex is on the positive x-axis and the others follow counterclockwise.
@@ -34,14 +37,20 @@ X = HPolygon(a,b,c)
 *Note*: Vertices in the polygon `X` are held in a one-dimensional array `X.plist`. 
 OK to look, but probably best to not touch.
 
+### Triangulation
+
+If `X` is a simple polygon (does not self intersect) then `triangulate(X)` returns a list of triangles that 
+dissect `X`.
+
 
 ### Associated Functions
 
 + `add_point!(X,P)` appends the point `P` as the last vertex of the polygon `X`.
 + `endpoints(X)` returns a list of the vertices of `X` in the order in which they are held in `X`.
 + `npoints(X)` returns the number of points in `X`.
-+ `angles(X)` returns a list containing the angles at each vertex.
++ `angles(X)` returns a list containing the angles at each vertex. Note that angles always have measure from 0 to π.
 + `sides(X)` returns a list of line segments that are the sides of the polygon.
++ `area(X)` returns the area of `X` assuming `X` is simple.
 + `perimeter(X)` returns the sum of the lengths of the sides of `X`. Notes:
   + If `X` has 0 or 1 vertices, the result is `0.0`.
   + If `X` has 2 vertices, the result is twice the distance between those two points.
