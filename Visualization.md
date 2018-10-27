@@ -7,7 +7,7 @@ julia> A = HPoint(1,0); B = HPoint(2,pi/2); S = A+B;
 julia> newdraw(); draw(A,B,S,HPlane()); finish()
 ```
 These commands draw the points `A` and `B` as dots, the segment `S` as an arc, the boundary of the hyperbolic plane as a dotted circle. The last line has three function calls that we explain here.
-+ `plot()` is a `Plots` function that clears the drawing screen.
++ `newdraw()` is a `SimpleDraw` function that clears the drawing screen.
 + `draw()` draws the various objects on the screen (in the order they are given).
 + `finish()` adjusts the aspect ratio and removes the coordinate axes, grid lines, and legends.
 
