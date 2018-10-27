@@ -2,9 +2,9 @@
 
 Using the `Plots` module, hyperbolic objects can be drawn on the screen. The key function is `draw()` which takes as argument an `HObject` or list of `HObjects` and draws them on the screen. It's best to start with an example:
 ```
-julia> using HyperbolicPlane, Plots
+julia> using HyperbolicPlane, SimpleDraw
 julia> A = HPoint(1,0); B = HPoint(2,pi/2); S = A+B;
-julia> plot(); draw(A,B,S,HPlane()); finish()
+julia> newdraw(); draw(A,B,S,HPlane()); finish()
 ```
 These commands draw the points `A` and `B` as dots, the segment `S` as an arc, the boundary of the hyperbolic plane as a dotted circle. The last line has three function calls that we explain here.
 + `plot()` is a `Plots` function that clears the drawing screen.
