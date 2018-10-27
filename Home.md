@@ -20,12 +20,13 @@ There are various advantages to working in this model, but our motivation is the
 ```
 pkg> add HyperbolicPlane
 ```
-It depends on the [`Plots`](https://github.com/JuliaPlots/Plots.jl), 
+It depends on the 
+[`SimpleDrawing`](https://github.com/scheinerman/SimpleDrawing.jl), 
 [`LinearFractionalTransformations`](https://github.com/scheinerman/LinearFractionalTransformations.jl), 
 and [`AbstractLattices`](https://github.com/scheinerman/AbstractLattices.jl)
 modules (which should automatically be loaded). We suggest starting a REPL session as follows:
 ```
-julia> using HyperbolicPlane, Plots
+julia> using HyperbolicPlane, SimpleDrawing
 ```
 
 
