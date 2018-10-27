@@ -28,6 +28,7 @@ modules (which should automatically be loaded). We suggest starting a REPL sessi
 ```
 julia> using HyperbolicPlane, SimpleDrawing
 ```
-
+See also sample code in the [`examples`](https://github.com/scheinerman/HyperbolicPlane.jl/tree/master/examples)
+directory.
 
 
