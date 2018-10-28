@@ -23,7 +23,7 @@ The following functions perform isometric transformations on their arguments (`H
 The following are `const` `LFT`s that may be useful to programmers. 
 These do not map the interior of the unit disk to itself; 
 as such, they are most useful when simply applied to complex values.
-+ `HyperbolicPlane.in_up` is a `LFT` that maps the unit disk to the upper half plane.
-+ `HyperbolicPlane.up_in` is `LFT` that maps the upper half plane to the unit disk.
++ `in_up` is a `LFT` that maps the unit disk to the upper half plane.
++ `up_in` is `LFT` that maps the upper half plane to the unit disk.
 
 
