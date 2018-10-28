@@ -9,7 +9,7 @@ As a remedy, we provide the `HContainer` type which is an unordered collection o
 ### Addition/Deletion
 
 Use these functions to modify an `HContainer`:
-+ `add!(C,X)` adds `X` to the container `C`.
++ `add_object!(C,X)` adds `X` to the container `C`.
 + `delete!(C,X)` deletes `X` from the container.
 
 Note that these functions are rather inefficient because we need to test if `X` is in the container by comparing it to the (potentially) all the elements in `C`.
